@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SmallScaleSolution.Filler.Lib10</RootNamespace>
+  </PropertyGroup>
+</Project>

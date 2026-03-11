@@ -1,0 +1,29 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Core/">
+    <Project Path="src/Core/Abstractions/Abstractions.csproj" />
+    <Project Path="src/Core/SharedKernel/SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/src/Features/">
+    <Project Path="src/Features/DatabaseLib/DatabaseLib.csproj" />
+    <Project Path="src/Features/FileSystemLib/FileSystemLib.csproj" />
+    <Project Path="src/Features/LoggingLib/LoggingLib.csproj" />
+  </Folder>
+  <Folder Name="/src/Filler/">
+    <Project Path="src/Filler/Lib01/Lib01.csproj" />
+    <Project Path="src/Filler/Lib02/Lib02.csproj" />
+    <Project Path="src/Filler/Lib03/Lib03.csproj" />
+    <Project Path="src/Filler/Lib04/Lib04.csproj" />
+    <Project Path="src/Filler/Lib05/Lib05.csproj" />
+    <Project Path="src/Filler/Lib06/Lib06.csproj" />
+    <Project Path="src/Filler/Lib07/Lib07.csproj" />
+    <Project Path="src/Filler/Lib08/Lib08.csproj" />
+    <Project Path="src/Filler/Lib09/Lib09.csproj" />
+    <Project Path="src/Filler/Lib10/Lib10.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DatabaseLib.Tests/DatabaseLib.Tests.csproj" />
+    <Project Path="tests/FileSystemLib.Tests/FileSystemLib.Tests.csproj" />
+    <Project Path="tests/LoggingLib.Tests/LoggingLib.Tests.csproj" />
+  </Folder>
+</Solution>

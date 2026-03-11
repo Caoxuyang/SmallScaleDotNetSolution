@@ -1,0 +1,11 @@
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+*.nupkg
+.nuget/
+.vs/
+*.suo
+*.user
+TestResults/
+.omc/
